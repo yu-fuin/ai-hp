@@ -85,3 +85,10 @@ footer p { margin:4px 0; font-size:.85rem; }
   .fg { grid-template-columns:1.5fr 1fr 1fr; }
 }
 .hero .pic img { width:100%; height:auto; max-height:520px; object-fit:contain; }
+.news { list-style:none; padding:0; margin:0 auto; max-width:720px; }
+.news li { display:grid; gap:2px 14px; padding:14px 6px; border-bottom:1px dashed var(--cream2); }
+.news time { color:var(--orange-d); font-weight:bold; font-size:.88rem; }
+.news b { color:var(--brown); }
+.sns { text-align:center; margin-top:24px; }
+.pill.insta { background:linear-gradient(45deg,#f2994a,#e0568a 60%,#8a5ad6); }
+@media (min-width:860px) { .news li { grid-template-columns:9em 1fr; } }
