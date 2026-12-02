@@ -194,7 +194,7 @@
     .head-tel { margin-left: auto; padding: 0 14px; }
     .head-tel .ico { width: 30px; height: 30px; font-size: .85rem; }
     .head-tel .num { font-size: .78rem; }
-    nav { order: 3; width: 100%; display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--pale2); gap: 0; }
+    nav { order: 3; width: 100%; display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid var(--pale2); gap: 0; }
     nav a { padding: 6px 0; font-size: .74rem; letter-spacing: 0; }
     nav a small { font-size: .5rem; letter-spacing: .04em; }
     nav a::after { bottom: 3px; left: 8px; right: 8px; }
@@ -246,6 +246,52 @@
   .insta-ico { display: flex; align-items: center; justify-content: center; align-self: center; width: 38px; height: 38px; border-radius: 50%; background: linear-gradient(45deg,#f2994a,#e0568a 60%,#8a5ad6); color: #fff; flex: none; margin: 0 6px; }
   .insta-ico svg { width: 22px; height: 22px; }
   @media (max-width: 859px) { .slides .s1 { background-size: contain; background-position: center; } .insta-ico { margin: 0 0 0 4px; } }
+
+  /* ===== 参考サイト風：写真が主役でシンプル ===== */
+  header { box-shadow: 0 1px 6px rgba(90,70,54,.1); }
+  header { min-height: 72px; }
+  .logo .jp { font-size: 1.5rem; text-shadow: none; }
+  .hero { min-height: 78vh; padding: 110px 16px 40px; text-align: center; justify-content: center; background: #fff8ef; }
+  .hero::before { background: rgba(255,248,239,.55); }
+  .hero::after { display: none; }
+  .hero .wrap { padding-bottom: 0; }
+  .slides span { opacity: 0; background-size: cover; background-position: center 65%; background-repeat: no-repeat; animation: slide 20s infinite; }
+  .slides .s1 { background-image: url(../images/gaikan.jpg); background-color: #fff8ef; animation-delay: 0s; }
+  .slides .s2 { background-image: url(../images/dagashi.jpg); animation-delay: 5s; }
+  .slides .s3 { background-image: url(../images/kodomoshokudo.jpg); animation-delay: 10s; }
+  .slides .s4 { background-image: url(../images/toshoshitsu.jpg); animation-delay: 15s; }
+  @keyframes slide { 0% { opacity: 0; } 5% { opacity: 1; } 25% { opacity: 1; } 30% { opacity: 0; } 100% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .slides span { animation: none; opacity: 0; } .slides .s1 { opacity: 1; } }
+  .hero h1 { font-size: 1.9rem; }
+  .concept { text-align: center; padding: 72px 16px 24px; }
+  .concept .en { color: var(--sky); letter-spacing: .3em; font-size: .85rem; margin: 0 0 6px; }
+  .concept h2 { margin: 0 0 18px; font-size: 1.6rem; color: var(--navy); letter-spacing: .06em; }
+  .concept p { max-width: 36em; margin: 0 auto; }
+  .sec-head { justify-content: center; text-align: center; }
+  .sec-title { border-left: none; padding: 0; text-align: center; }
+  .sec-title h2::before, .sec-title h2::after { content: ""; display: inline-block; width: 36px; height: 2px; background: var(--pale2); vertical-align: middle; margin: 0 14px; }
+  .sec-lead { max-width: none; }
+  .slant::before { display: none; }
+  .reason2 { background: var(--pale); }
+  .r3 { display: grid; grid-template-columns: 1fr; gap: 28px; }
+  .r3-item { text-align: center; }
+  .r3-item .ic { display: inline-flex; width: 64px; height: 64px; border-radius: 50%; background: #fff; color: var(--sky); font-weight: 800; font-size: 1.4rem; align-items: center; justify-content: center; margin-bottom: 8px; }
+  .r3-item h3 { margin: 0 0 6px; color: var(--navy); font-size: 1.1rem; }
+  .r3-item p { margin: 0; font-size: .92rem; }
+  .svc-card { box-shadow: none; border: 1px solid var(--pale2); }
+  @media (min-width: 860px) { .r3 { grid-template-columns: repeat(3, 1fr); } .hero h1 { font-size: 2.8rem; } }
+  @media (max-width: 859px) {
+    .hero { display: flex; min-height: 70vh; padding: 130px 16px 40px; }
+    .slides { position: absolute; inset: 0; height: auto; margin: 0; background: transparent; }
+    .hero::before { display: block; }
+    .hero .wrap { padding-bottom: 0; }
+  }
+  .sec-head { flex-direction: column; gap: 10px; }
+  .hero::before { background: rgba(255,248,239,.42); }
+  .concept p { max-width: 42em; }
+
+  .slides .s1 { background-size: cover; background-position: center 65%; }
+  @media (max-width: 859px) { .slides .s1 { background-size: cover; background-position: center; } }
 </style>
 </head>
 <body>
@@ -255,24 +301,29 @@
   <a class="insta-ico" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram（リンク先は仮）"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
   <nav>
     <a class="on" href="#top">トップ<small>TOP</small></a>
+    <a href="#concept">コンセプト<small>CONCEPT</small></a>
     <a href="#service">ご案内<small>GUIDE</small></a>
     <a href="#reason">私たちの特長<small>STRENGTH</small></a>
     <a href="#about">団体概要<small>ABOUT</small></a>
     <a class="n-contact" href="#contact">お問い合わせ<small>CONTACT</small></a>
   </nav>
-  <a class="head-tel" href="#contact">
-    <span class="ico">☎</span>
-    <span><span class="num"><span class="pc-only">電話番号：要確認</span><span class="sp-only">お問い合わせ</span></span><br><span class="cap">営業 水・金・土 15:00〜21:00</span></span>
-  </a>
 </header>
 
 <section id="top" class="hero">
-  <div class="slides" aria-hidden="true"><span class="s1"></span></div>
+  <div class="slides" aria-hidden="true"><span class="s1"></span><span class="s2"></span><span class="s3"></span><span class="s4"></span></div>
   <div class="wrap">
     <p class="en-tag">DAGASHI CAFE &amp; KODOMO SHOKUDO</p>
     <h1>0歳から80歳まで、<br><em>ふらっと</em>立ち寄れる<br>まちの居場所</h1>
     <p class="sub">駄菓子屋カフェと子ども食堂。<br>2階は誰でも無料で使える図書室・フリースペースです。</p>
     <a class="pill gold" href="#contact">お問い合わせはこちら</a>
+  </div>
+</section>
+
+<section id="concept" class="concept">
+  <div class="wrap">
+    <p class="en">CONCEPT</p>
+    <h2>ふらっと、ゆっくり、ここにいていい。</h2>
+    <p>駄菓子屋の入りやすさと、福祉の専門性をあわせもつ、まちの居場所です。<br>子どもも、親御さんも、お年寄りも。世代を問わず、どなたでもお越しください。</p>
   </div>
 </section>
 
@@ -308,16 +359,15 @@
   </div>
 </section>
 
-<section id="reason" class="reason">
-  <div class="reason-grid">
-    <div class="reason-pic">
-      <span class="ph">写真差し替え</span>
-      <div class="cap"><span class="en">STRENGTH</span><h2>私たちの特長</h2></div>
+<section id="reason" class="reason2">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-title"><span class="en">STRENGTH</span><h2>私たちの特長</h2></div>
     </div>
-    <div class="reason-list">
-      <div class="reason-item"><span class="no">01</span><span class="ic">専</span><div><h3>福祉の専門性</h3><p>代表は作業療法士。「近所のおせっかいなおばさん」のように、安心して過ごせる空気をつくっています。</p></div></div>
-      <div class="reason-item"><span class="no">02</span><span class="ic">軽</span><div><h3>駄菓子屋だから入りやすい</h3><p>相談窓口と構えず、年齢や事情に関係なく、ふらっと立ち寄れます。</p></div></div>
-      <div class="reason-item"><span class="no">03</span><span class="ic">輪</span><div><h3>商品券でつながる地域の善意</h3><p>大人が買った・寄付した商品券が、子どもの笑顔になります。<span class="tbc">（金額・買い方は要確認）</span></p></div></div>
+    <div class="r3">
+      <div class="r3-item"><span class="ic">専</span><h3>福祉の専門性</h3><p>代表は作業療法士。「近所のおせっかいなおばさん」のように、安心して過ごせる空気をつくっています。</p></div>
+      <div class="r3-item"><span class="ic">軽</span><h3>駄菓子屋だから入りやすい</h3><p>相談窓口と構えず、年齢や事情に関係なく、ふらっと立ち寄れます。</p></div>
+      <div class="r3-item"><span class="ic">輪</span><h3>商品券でつながる地域の善意</h3><p>大人が買った・寄付した商品券が、子どもの笑顔になります。<span class="tbc">（金額・買い方は要確認）</span></p></div>
     </div>
   </div>
 </section>
