@@ -3,4 +3,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yu-fuin.github.io/ai-hp/clients/cXXX/sitemap.xml
+Sitemap: https://yu-fuin.github.io/ai-hp/clients/c002/sitemap.xml
